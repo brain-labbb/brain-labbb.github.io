@@ -73,7 +73,7 @@
     <p class="note">* Equal contribution &nbsp;·&nbsp; † Project leader &nbsp;·&nbsp; ‡ Corresponding author</p>
 
     <article class="pub">
-      <a class="thumb" href="https://brain-labbb.github.io/partbloom-page/" tabindex="-1" aria-hidden="true"><img src="assets/partbloom.jpg" width="960" height="540" loading="lazy" alt=""></a>
+      <a class="thumb" href="https://brain-labbb.github.io/partbloom-page/" tabindex="-1" aria-hidden="true"><video autoplay loop muted playsinline preload="metadata" poster="assets/partbloom.jpg" width="640" height="360" aria-label="PartBloom demo: an input image becomes a part-level 3D asset that is then rigged and animated"><source src="assets/partbloom.mp4" type="video/mp4"></video></a>
       <div>
         <p class="venue">Preprint · Under review</p>
         <h3>PartBloom: Structure First. Details Bloom.</h3>
@@ -86,7 +86,7 @@
     <h3 class="group">RoboFlywheel asset trilogy</h3>
 
     <article class="pub">
-      <a class="thumb" href="https://roboflywheel-com.github.io/RoboFlywheel-Articulation/" tabindex="-1" aria-hidden="true"><img src="assets/rfw-a.jpg" width="960" height="540" loading="lazy" alt=""></a>
+      <a class="thumb" href="https://roboflywheel-com.github.io/RoboFlywheel-Articulation/" tabindex="-1" aria-hidden="true"><video autoplay loop muted playsinline preload="metadata" poster="assets/rfw-a.jpg" width="640" height="360" aria-label="RFW-A demo: articulated assets moving in space, outdoor, indoor and laboratory scenes"><source src="assets/rfw-a.mp4" type="video/mp4"></video></a>
       <div>
         <p class="venue">arXiv 2026 · Under review</p>
         <h3>RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories</h3>
@@ -119,16 +119,17 @@
     </article>
   </section>
 
+  <div class="cols">
   <section id="experience">
     <h2>Experience</h2>
     <ul class="timeline">
       <li>
-        <time>Mar 2026 – Present</time>
-        <div><h3>Tsinghua University</h3><p>Research Intern</p></div>
+        <img class="logo" src="assets/logos/tsinghua.png" width="192" height="192" loading="lazy" alt="Tsinghua University logo">
+        <div><h3>Tsinghua University</h3><p>Research Intern</p><time>Mar 2026 – Present</time></div>
       </li>
       <li>
-        <time>Jul 2026 – Nov 2026</time>
-        <div><h3>Alibaba DAMO Academy</h3><p>Research Intern, Embodied AI</p></div>
+        <img class="logo" src="assets/logos/damo.png" width="280" height="144" loading="lazy" alt="Alibaba DAMO Academy logo">
+        <div><h3>Alibaba DAMO Academy</h3><p>Research Intern, Embodied AI</p><time>Jul 2026 – Nov 2026</time></div>
       </li>
     </ul>
   </section>
@@ -137,15 +138,16 @@
     <h2>Education</h2>
     <ul class="timeline">
       <li>
-        <time>2026 – Present</time>
-        <div><h3>Beijing Institute of Technology</h3><p>Master's student</p></div>
+        <img class="logo" src="assets/logos/bit.png" width="192" height="192" loading="lazy" alt="Beijing Institute of Technology logo">
+        <div><h3>Beijing Institute of Technology</h3><p>Master's student</p><time>2026 – Present</time></div>
       </li>
       <li>
-        <time>2022 – 2026</time>
-        <div><h3>Beijing Institute of Technology</h3><p>B.S. in Applied Physics</p></div>
+        <img class="logo" src="assets/logos/bit.png" width="192" height="192" loading="lazy" alt="Beijing Institute of Technology logo">
+        <div><h3>Beijing Institute of Technology</h3><p>B.S. in Applied Physics</p><time>2022 – 2026</time></div>
       </li>
     </ul>
   </section>
+  </div>
 
 </main>
 
@@ -153,5 +155,23 @@
   <p>© 2026 Yuanbo Lyu · <a href="mailto:yuanbobrain@163.com">yuanbobrain@163.com</a></p>
   <p>Last updated December 2026</p>
 </footer>
+<script>
+// Play preview videos only while they are on screen; show controls instead if the visitor prefers reduced motion.
+(function () {
+  var videos = document.querySelectorAll('.thumb video');
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    videos.forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+    return;
+  }
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+      else e.target.pause();
+    });
+  }, { threshold: 0.25 });
+  videos.forEach(function (v) { io.observe(v); });
+})();
+</script>
 </body>
 </html>
