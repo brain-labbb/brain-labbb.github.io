@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuanbo Lyu</title>
+<meta name="description" content="Yuanbo Lyu is a master's student at Beijing Institute of Technology working on 3D generation, embodied AI, and world models.">
+<meta name="author" content="Yuanbo Lyu">
+<meta property="og:title" content="Yuanbo Lyu">
+<meta property="og:description" content="Master's student at Beijing Institute of Technology. 3D generation, embodied AI, and world models.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/profile.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4e5f'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23fff'%3EYL%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">Yuanbo Lyu</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <section id="about" class="about">
+    <div class="about-text">
+      <p class="eyebrow">3D generation · Embodied AI · World models</p>
+      <h1>Yuanbo Lyu</h1>
+      <p>
+        I am a master's student at <a href="https://english.bit.edu.cn/">Beijing Institute of Technology</a>,
+        where I also received my bachelor's degree in Applied Physics. I am currently a research intern at
+        Tsinghua University, and I previously interned at Alibaba DAMO Academy, working on embodied AI.
+      </p>
+      <p>
+        My research interests are <strong>3D generation</strong>, <strong>embodied AI</strong>, and
+        <strong>world models</strong>. Recently I have been working on generating simulation-ready 3D assets
+        at scale, and on agents that build structured, part-level 3D objects.
+      </p>
+      <ul class="links">
+        <li><a href="mailto:yuanbobrain@163.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+          yuanbobrain@163.com</a></li>
+        <li><a href="https://github.com/brain-labbb">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.5 1.4-4.5-2.3-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          GitHub</a></li>
+      </ul>
+    </div>
+    <figure class="portrait">
+      <img src="assets/profile.jpg" width="800" height="1000" alt="Portrait of Yuanbo Lyu by the sea">
+    </figure>
+  </section>
+
+  <section id="news">
+    <h2>News</h2>
+    <ul class="news">
+      <li><time datetime="2026-11">Nov 2026</time><span>Released <a href="https://brain-labbb.github.io/partbloom-page/">PartBloom</a>, an agentic framework for part-level 3D generation, with code.</span></li>
+      <li><time datetime="2026-11">Nov 2026</time><span><a href="https://arxiv.org/abs/2611.33013">RFW-W</a> and <a href="https://arxiv.org/abs/2611.23056">RFW-S</a> are on arXiv, completing the RoboFlywheel asset trilogy.</span></li>
+      <li><time datetime="2026-10-29">Oct 29, 2026</time><span><a href="https://arxiv.org/abs/2610.40333">RFW-A</a> is on arXiv, with code and a dataset of 400K articulated assets.</span></li>
+    </ul>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <p class="note">* Equal contribution &nbsp;·&nbsp; † Project leader &nbsp;·&nbsp; ‡ Corresponding author</p>
+
+    <article class="pub">
+      <a class="thumb" href="https://brain-labbb.github.io/partbloom-page/" tabindex="-1" aria-hidden="true"><img src="assets/partbloom.jpg" width="960" height="540" loading="lazy" alt=""></a>
+      <div>
+        <p class="venue">Preprint · Under review</p>
+        <h3>PartBloom: Structure First. Details Bloom.</h3>
+        <p class="authors"><strong>Yuanbo Lyu</strong>, et al.</p>
+        <p class="summary">An LLM agent plans an object's functional parts and builds them as a coarse voxel proxy. A diffusion model then refines the proxy into a detailed, textured 3D asset with one mesh per part.</p>
+        <p class="pub-links"><a href="https://brain-labbb.github.io/partbloom-page/">Project</a><a href="https://github.com/brain-labbb/PartBloom">Code</a></p>
+      </div>
+    </article>
+
+    <h3 class="group">RoboFlywheel asset trilogy</h3>
+
+    <article class="pub">
+      <a class="thumb" href="https://roboflywheel-com.github.io/RoboFlywheel-Articulation/" tabindex="-1" aria-hidden="true"><img src="assets/rfw-a.jpg" width="960" height="540" loading="lazy" alt=""></a>
+      <div>
+        <p class="venue">arXiv 2026 · Under review</p>
+        <h3>RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories</h3>
+        <p class="authors"><strong>Yuanbo Lyu</strong>*, Changjian Pan*, Saining Zhang*†, Yi Yang*, Peishuo Li, Zhiheng Li, Jialu Liu, Junhao Chen, Jiawei Weng, Yupeng Gao, Weiqing Xiao, Wenyi Li, Jiarui Guo, Rui Zhang, Jingrun Du, Weiyi Lin, Zenan Meng‡, Hu Wei‡, Lin Qu, Zongzheng Zhang, Hao Zhao, Chaojian Li‡</p>
+        <p class="summary">Agents write and validate category-level procedural generators, which then produce articulated assets with no further model calls. The resulting dataset has over 400K simulation-ready assets in more than 500 categories.</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2610.40333">Paper</a><a href="https://roboflywheel-com.github.io/RoboFlywheel-Articulation/">Project</a><a href="https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation">Code</a><a href="https://modelscope.cn/datasets/RoboFlywheel/RoboFlywheel-Articulation">Dataset</a></p>
+      </div>
+    </article>
+
+    <article class="pub">
+      <a class="thumb" href="https://roboflywheel-com.github.io/RoboFlywheel-World/" tabindex="-1" aria-hidden="true"><img src="assets/rfw-w.jpg" width="960" height="540" loading="lazy" alt=""></a>
+      <div>
+        <p class="venue">arXiv 2026 · Under review</p>
+        <h3>RFW-W: Scaling Physical Asset Universes for Generative Embodied Simulation</h3>
+        <p class="authors">Jiawei Weng*, Rui Zhang*, Saining Zhang*†, Changjian Pan*, <strong>Yuanbo Lyu</strong>*, Jiarui Guo*, Yongzhi Li, Guolin Liu, Jialu Liu, Jiankun Wang, Yi Yang, Peishuo Li, Zhiheng Li, Jiaying Wan, Junhao Chen, Weiqing Xiao, Jingrun Du, Wenyi Li, Weiyi Lin, Zenan Meng‡, Hu Wei‡, Lin Qu, Zongzheng Zhang, Hao Zhao, Chaojian Li‡</p>
+        <p class="summary">Builds simulation-ready objects and assembles them into scenes around a specified task. The rigid asset set has over 520K objects in 1,212 categories, each with functional parts, collision geometry, and physical properties.</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2611.33013">Paper</a><a href="https://roboflywheel-com.github.io/RoboFlywheel-World/">Project</a><a href="https://github.com/RoboFlywheel-com/RoboFlywheel-World">Code</a><a href="https://modelscope.cn/datasets/RoboFlywheel/RoboFlywheel-Rigid">Dataset</a></p>
+      </div>
+    </article>
+
+    <article class="pub">
+      <a class="thumb" href="https://roboflywheel-com.github.io/RoboFlywheel-Soft/" tabindex="-1" aria-hidden="true"><img src="assets/rfw-s.jpg" width="960" height="540" loading="lazy" alt=""></a>
+      <div>
+        <p class="venue">arXiv 2026 · Under review</p>
+        <h3>RFW-S: Everyday Deformable Objects with Independent Simulation Verification</h3>
+        <p class="authors">Jiarui Guo*, Saining Zhang*†, Jiaying Wan, Jiawei Weng, Junhao Chen, Rui Zhang, <strong>Yuanbo Lyu</strong>, Zhiheng Lee, Peishuo Li, Jingrun Du, Weiqing Xiao, Weiyi Lin, Zenan Meng‡, Hu Wei‡, Lin Qu, Zongzheng Zhang, Hao Zhao, Chaojian Li‡</p>
+        <p class="summary">A resource of 100,000 everyday deformable objects in 485 categories. Each asset's simulator parameters are calibrated and then checked with a separate simulation test.</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2611.23056">Paper</a><a href="https://roboflywheel-com.github.io/RoboFlywheel-Soft/">Project</a><a href="https://github.com/RoboFlywheel-com/RoboFlywheel-Soft">Code</a><a href="https://modelscope.cn/datasets/RoboFlywheel/RoboFlywheel-Soft">Dataset</a></p>
+      </div>
+    </article>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ul class="timeline">
+      <li>
+        <time>Mar 2026 – Present</time>
+        <div><h3>Tsinghua University</h3><p>Research Intern</p></div>
+      </li>
+      <li>
+        <time>Jul 2026 – Nov 2026</time>
+        <div><h3>Alibaba DAMO Academy</h3><p>Research Intern, Embodied AI</p></div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="timeline">
+      <li>
+        <time>2026 – Present</time>
+        <div><h3>Beijing Institute of Technology</h3><p>Master's student</p></div>
+      </li>
+      <li>
+        <time>2022 – 2026</time>
+        <div><h3>Beijing Institute of Technology</h3><p>B.S. in Applied Physics</p></div>
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>© 2026 Yuanbo Lyu · <a href="mailto:yuanbobrain@163.com">yuanbobrain@163.com</a></p>
+  <p>Last updated December 2026</p>
+</footer>
+</body>
+</html>
