@@ -1,11 +1,11 @@
 :root {
-  --bg: #fbfaf7;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --text: #1c1f23;
+  --text: #1e282e;
   --muted: #5f666e;
-  --line: #e4e1da;
+  --line: #e3e7ea;
   --accent: #1f4e5f;
-  --accent-soft: #e6eef0;
+  --accent-soft: #eef3f5;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Songti SC", serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
   color-scheme: light dark;
