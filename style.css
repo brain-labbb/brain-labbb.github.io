@@ -117,13 +117,13 @@ h1 { font-family: var(--serif); font-size: 52px; line-height: 1.1; letter-spacin
   --c: var(--muted);
   display: inline-flex; align-items: center; gap: 5px;
   font-size: 13.5px; font-weight: 500; text-decoration: none; padding: 3px 10px;
-  border: 1px solid color-mix(in srgb, var(--c) 40%, var(--surface)); border-radius: 7px;
-  background: color-mix(in srgb, var(--c) 14%, var(--surface)); color: var(--c);
+  border: 1px solid color-mix(in srgb, var(--c) 38%, var(--surface)); border-radius: 7px;
+  background: color-mix(in srgb, var(--c) 12%, var(--surface)); color: var(--c);
   transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
 }
 .pill:hover {
-  border-color: color-mix(in srgb, var(--c) 60%, var(--surface));
-  background: color-mix(in srgb, var(--c) 23%, var(--surface));
+  border-color: color-mix(in srgb, var(--c) 58%, var(--surface));
+  background: color-mix(in srgb, var(--c) 21%, var(--surface));
   color: var(--c); transform: translateY(-1px);
 }
 .pill--paper { --c: #a3271f; }
