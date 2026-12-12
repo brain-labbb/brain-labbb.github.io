@@ -81,25 +81,56 @@ h1 { font-family: var(--serif); font-size: 52px; line-height: 1.1; letter-spacin
 .timeline time { display: block; }
 
 /* Publications */
-.note { color: var(--muted); font-size: 13.5px; margin: -8px 0 20px; }
-.group { font-family: var(--serif); font-size: 19px; margin: 30px 0 4px; color: var(--text); }
-.pub { display: grid; grid-template-columns: 350px minmax(0, 1fr); gap: 30px; padding: 24px 0; align-items: start; border-bottom: 1px solid var(--line); }
-.pub:last-of-type { border-bottom: 0; }
-.thumb img, .thumb video { display: block; height: auto; border-radius: 10px; border: 1px solid var(--line); aspect-ratio: 16 / 9; object-fit: cover; width: 100%; background: var(--surface); }
+.note { color: var(--muted); font-size: 13.5px; margin: -8px 0 26px; }
+.group { font-family: var(--serif); font-size: 19px; margin: 44px 0 20px; color: var(--text); }
+/* Rows are separated by whitespace instead of rules. */
+.pub { display: grid; grid-template-columns: 350px minmax(0, 1fr); gap: 30px; align-items: start; margin-bottom: 52px; }
+.pub:last-of-type { margin-bottom: 0; }
+.thumb {
+  display: block; border-radius: 10px; overflow: hidden; background: var(--surface);
+  box-shadow: 0 1px 2px rgb(17 24 39 / 0.08), 0 0 0 1px rgb(17 24 39 / 0.05);
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+.thumb:hover { box-shadow: 0 10px 28px rgb(31 41 55 / 0.16); transform: translateY(-2px); }
+.thumb img, .thumb video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--surface); }
+.venue-line { font-size: 13.5px; margin-bottom: 7px; }
 .venue {
   display: inline-block; font-size: 12.5px; font-weight: 600; letter-spacing: 0.02em;
-  color: var(--accent); background: var(--accent-soft); padding: 2px 9px; border-radius: 999px; margin-bottom: 8px;
+  color: var(--accent); background: var(--accent-soft); padding: 1px 8px; border-radius: 5px;
 }
-.pub h3 { font-size: 19px; line-height: 1.38; font-weight: 650; }
-.authors { color: var(--muted); font-size: 14.5px; line-height: 1.55; margin-top: 6px; }
-.authors strong { color: var(--text); font-weight: 650; }
-.summary { font-size: 15.5px; line-height: 1.6; margin-top: 8px; }
-.pub-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.pub-links a {
-  font-size: 14px; text-decoration: none; padding: 3px 12px;
-  border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+.venue-state { color: var(--muted); font-style: italic; margin-left: 8px; }
+.pub h3 { font-size: 21.5px; line-height: 1.32; font-weight: 700; letter-spacing: -0.01em; }
+.pub h3 a { color: inherit; text-decoration: none; }
+.pub h3 a:hover { color: var(--accent); }
+.authors { color: var(--muted); font-size: 14.5px; line-height: 1.55; margin-top: 7px; }
+.authors strong { color: var(--accent); font-weight: 650; white-space: nowrap; }
+.summary { font-size: 15.5px; line-height: 1.6; margin-top: 9px; }
+.tldr {
+  display: inline-block; margin-right: 7px; padding: 0 6px; vertical-align: 1.5px;
+  border: 1px solid var(--line); border-radius: 5px;
+  font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--muted);
 }
-.pub-links a:hover { border-color: var(--accent); }
+.pub-links { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 13px; }
+/* Link pills: --c sets the text colour and tints the border and background. */
+.pill {
+  --c: var(--muted);
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 13.5px; font-weight: 500; text-decoration: none; padding: 3px 10px;
+  border: 1px solid color-mix(in srgb, var(--c) 26%, var(--surface)); border-radius: 7px;
+  background: color-mix(in srgb, var(--c) 9%, var(--surface)); color: var(--c);
+  transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
+}
+.pill:hover {
+  border-color: color-mix(in srgb, var(--c) 46%, var(--surface));
+  background: color-mix(in srgb, var(--c) 17%, var(--surface));
+  color: var(--c); transform: translateY(-1px);
+}
+.pill--paper { --c: #a3271f; }
+.pill--project { --c: var(--accent); }
+.pill--code { --c: #2b3a42; }
+.pill--dataset { --c: #1f7a4d; }
+.ico { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 
 footer.wrap { margin-top: 56px; padding-top: 22px; padding-bottom: 40px; background: linear-gradient(var(--line), var(--line)) no-repeat 24px 0 / calc(100% - 48px) 1px; color: var(--muted); font-size: 13.5px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 24px; }
 
@@ -115,10 +146,37 @@ footer.wrap { margin-top: 56px; padding-top: 22px; padding-bottom: 40px; backgro
   .portrait { max-width: 160px; }
   h1 { font-size: 36px; }
   .about-text p { font-size: 17px; }
-  .pub { grid-template-columns: 1fr; gap: 14px; }
+  .pub { grid-template-columns: 1fr; gap: 14px; margin-bottom: 40px; }
+  .pub h3 { font-size: 19.5px; }
   .news li { grid-template-columns: 1fr; gap: 2px; }
   .timeline li { grid-template-columns: 52px 1fr; gap: 14px; }
   .logo { width: 52px; height: 52px; padding: 5px; border-radius: 10px; }
   .nav nav { gap: 16px; }
   .brand { display: none; }
+}
+
+/* Print / save-as-PDF: text-only CV, no nav, no video, no interaction. */
+@media print {
+  @page { margin: 14mm; }
+  .nav, .skip, .sprite, .thumb { display: none !important; }
+  html { scroll-behavior: auto; }
+  body { font-size: 10.5pt; }
+  .wrap { max-width: none; padding: 0; }
+  section { padding: 14px 0 0; }
+  h1 { font-size: 26pt; }
+  h2 { font-size: 15pt; padding-bottom: 6px; margin-bottom: 10px; }
+  .about { grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding-top: 0; }
+  .about-text p { font-size: 10.5pt; }
+  .portrait img { box-shadow: none; }
+  .group { margin: 16px 0 8px; break-after: avoid; page-break-after: avoid; }
+  h2 { break-after: avoid; page-break-after: avoid; }
+  .venue { background: none; box-shadow: inset 0 0 0 1px #bbb; color: var(--text); }
+  .pub { grid-template-columns: 1fr; margin-bottom: 14px; break-inside: avoid; page-break-inside: avoid; }
+  .pub h3 { font-size: 12pt; }
+  .authors, .summary { font-size: 9.5pt; }
+  .pill { border-color: #bbb; background: none; color: var(--text); }
+  .cols { break-inside: avoid; page-break-inside: avoid; }
+  .news li, .timeline li { break-inside: avoid; page-break-inside: avoid; }
+  a { color: var(--text); }
+  footer.wrap { margin-top: 18px; }
 }
