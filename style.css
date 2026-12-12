@@ -1,9 +1,9 @@
 :root {
-  --bg: #f2f6f9;
+  --bg: #f5f6f7;
   --surface: #ffffff;
   --text: #1e282e;
   --muted: #5f666e;
-  --line: #dbe4ec;
+  --line: #e2e5e8;
   --accent: #1f4e5f;
   --accent-soft: #ffffff;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Songti SC", serif;
@@ -126,10 +126,10 @@ h1 { font-family: var(--serif); font-size: 52px; line-height: 1.1; letter-spacin
   background: color-mix(in srgb, var(--c) 21%, var(--surface));
   color: var(--c); transform: translateY(-1px);
 }
-.pill--paper { --c: #a3271f; }
+.pill--paper { --c: #7d4a44; }
 .pill--project { --c: var(--accent); }
 .pill--code { --c: #2b3a42; }
-.pill--dataset { --c: #1a6b43; }
+.pill--dataset { --c: #2c6b5e; }
 .ico { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 
