@@ -1,11 +1,11 @@
 :root {
-  --bg: #ffffff;
+  --bg: #f2f6f9;
   --surface: #ffffff;
   --text: #1e282e;
   --muted: #5f666e;
-  --line: #e3e7ea;
+  --line: #dbe4ec;
   --accent: #1f4e5f;
-  --accent-soft: #eef3f5;
+  --accent-soft: #ffffff;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Songti SC", serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
   color-scheme: light;
@@ -97,6 +97,7 @@ h1 { font-family: var(--serif); font-size: 52px; line-height: 1.1; letter-spacin
 .venue {
   display: inline-block; font-size: 12.5px; font-weight: 600; letter-spacing: 0.02em;
   color: var(--accent); background: var(--accent-soft); padding: 1px 8px; border-radius: 5px;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 22%, var(--surface));
 }
 .venue-state { color: var(--muted); font-style: italic; margin-left: 8px; }
 .pub h3 { font-size: 21.5px; line-height: 1.32; font-weight: 700; letter-spacing: -0.01em; }
@@ -116,19 +117,19 @@ h1 { font-family: var(--serif); font-size: 52px; line-height: 1.1; letter-spacin
   --c: var(--muted);
   display: inline-flex; align-items: center; gap: 5px;
   font-size: 13.5px; font-weight: 500; text-decoration: none; padding: 3px 10px;
-  border: 1px solid color-mix(in srgb, var(--c) 26%, var(--surface)); border-radius: 7px;
-  background: color-mix(in srgb, var(--c) 9%, var(--surface)); color: var(--c);
+  border: 1px solid color-mix(in srgb, var(--c) 40%, var(--surface)); border-radius: 7px;
+  background: color-mix(in srgb, var(--c) 14%, var(--surface)); color: var(--c);
   transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
 }
 .pill:hover {
-  border-color: color-mix(in srgb, var(--c) 46%, var(--surface));
-  background: color-mix(in srgb, var(--c) 17%, var(--surface));
+  border-color: color-mix(in srgb, var(--c) 60%, var(--surface));
+  background: color-mix(in srgb, var(--c) 23%, var(--surface));
   color: var(--c); transform: translateY(-1px);
 }
 .pill--paper { --c: #a3271f; }
 .pill--project { --c: var(--accent); }
 .pill--code { --c: #2b3a42; }
-.pill--dataset { --c: #1f7a4d; }
+.pill--dataset { --c: #1a6b43; }
 .ico { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 
